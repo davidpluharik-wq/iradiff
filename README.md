@@ -1,5 +1,7 @@
 # iradiff
 
+[![CI](https://github.com/davidpluharik-wq/iradiff/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/iradiff/actions/workflows/ci.yml)
+
 Offline differ and linter for Cisco-style prefix-lists, ACLs and static routes.
 `iradiff` parses a deterministic subset of router configuration text, flags
 duplicate, shadowed, empty and malformed entries and summarizes structural
